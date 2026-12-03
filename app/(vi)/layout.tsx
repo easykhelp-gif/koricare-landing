@@ -3,7 +3,7 @@ import "../globals.css";
 import GoogleAnalytics from "../../components/GoogleAnalytics";
 
 export const metadata: Metadata = {
-  title: "Kori Care | Cổng thông tin hỗ trợ đời sống tại Hàn Quốc (Tiếng Việt)",
+  title: "Kori Care · koricare.kr | Cổng thông tin hỗ trợ đời sống tại Hàn Quốc (Tiếng Việt)",
   description: "Trang chủ chính thức Kori Care cung cấp công cụ tính trợ cấp thôi việc, tư vấn visa, y tế và thư mục dịch vụ cho người Việt tại Hàn Quốc.",
   keywords: [
     "Kori Care", "trợ cấp thôi việc Hàn Quốc", "người Việt tại Hàn Quốc", 
@@ -74,7 +74,9 @@ export default function VietnameseLayout({ children }: { children: React.ReactNo
               "logo": "https://www.koricare.kr/koricare_main_logo_nobg.png",
               "sameAs": [
                 "https://m.me/theokoricare",
-                "https://line.me/R/ti/p/@768mkjml"
+                "https://line.me/R/ti/p/@768mkjml",
+                "https://www.youtube.com/@KoriCare",
+                "https://www.tiktok.com/@koricare.kr"
               ],
               "description": "Kori Care takes on everyday, labor, visa and medical matters for foreign residents in Korea, assigns each case to the right expert and manages it to completion.",
               "contactPoint": {

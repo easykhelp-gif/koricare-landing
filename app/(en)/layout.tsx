@@ -3,8 +3,8 @@ import "../globals.css";
 import GoogleAnalytics from "../../components/GoogleAnalytics";
 
 export const metadata: Metadata = {
-  title: "Kori Care | Official Korea Support Portal for Foreign Residents & Workers",
-  description: "Official Kori Care platform providing legal severance pay calculator, visa consultation, medical booking, and foreigner directories in South Korea.",
+  title: "Kori Care · koricare.kr | Korea Life Guide for Foreign Residents & Workers",
+  description: "Kori Care (koricare.kr) offers a severance pay calculator, labor and visa guides, hospital and office directories, and 1:1 help for foreign residents and workers in South Korea.",
   keywords: [
     "Kori Care", "koricare", "koricare.kr", "코리케어", "KoriCare Korea", 
     "Korea Foreigner Portal", "Severance Pay Calculator Korea", "Foreign Worker Support Korea", 
@@ -67,6 +67,19 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* 구글 사이트 이름은 첫 화면의 WebSite 데이터를 본다. 붙여 쓴 "Koricare" 검색을 위해 alternateName 에 둔다. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "name": "Kori Care",
+              "alternateName": ["Koricare", "코리케어"],
+              "url": "https://www.koricare.kr/"
+            })
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -75,11 +88,13 @@ export default function RootLayout({
               "@type": "Organization",
               "name": "Kori Care",
               "alternateName": ["Koricare", "KoriCare", "코리케어", "โครีแคร์", "Kori Care Korea"],
-              "url": "https://koricare.kr",
-              "logo": "https://koricare.kr/koricare_main_logo_nobg.png",
+              "url": "https://www.koricare.kr/",
+              "logo": "https://www.koricare.kr/koricare_main_logo_nobg.png",
               "sameAs": [
                 "https://m.me/theokoricare",
-                "https://line.me/R/ti/p/@768mkjml"
+                "https://line.me/R/ti/p/@768mkjml",
+                "https://www.youtube.com/@KoriCare",
+                "https://www.tiktok.com/@koricare.kr"
               ],
               "description": "Kori Care takes on everyday, labor, visa and medical matters for foreign residents in Korea, assigns each case to the right expert and manages it to completion.",
               "contactPoint": {

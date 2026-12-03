@@ -216,7 +216,7 @@ export default function CTASection({ lang = "en" }: CTASectionProps) {
               margin: "8px 0 0",
             }}
           >
-            Kori Care · 코리케어 · โครีแคร์
+            Kori Care · Koricare · 코리케어 · โครีแคร์
           </p>
           <div style={{ marginTop: 6, display: "flex", justifyContent: "center", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
             <a

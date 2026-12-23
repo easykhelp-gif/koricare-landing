@@ -27,6 +27,8 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "Korean Name by Birth Date",
       nameSub: "Named for the element you need",
       nameUrl: "https://www.koricare.kr/link/korean-name/?ref=home",
+      dreamBtn: "Dream Meaning",
+      dreamUrl: "https://www.koricare.kr/link/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
       lineBtn: "LINE Chat",
@@ -44,6 +46,8 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "ชื่อเกาหลีจากวันเกิด",
       nameSub: "ตั้งชื่อตามซาจู เติมธาตุที่คุณต้องการ",
       nameUrl: "https://www.koricare.kr/link/th/korean-name/?ref=home",
+      dreamBtn: "ทำนายฝัน",
+      dreamUrl: "https://www.koricare.kr/link/th/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
       lineBtn: "LINE Chat",
@@ -61,6 +65,8 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "Tên Hàn theo ngày sinh",
       nameSub: "Tên bổ sung hành bạn cần",
       nameUrl: "https://www.koricare.kr/link/vi/korean-name/?ref=home",
+      dreamBtn: "Giải mộng",
+      dreamUrl: "https://www.koricare.kr/link/vi/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
       lineBtn: "LINE Chat",
@@ -322,38 +328,69 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
             <span style={{ gridColumn: 3, textAlign: "left" }}>{t.calcBtn}</span>
           </a>
 
-          {/* 3. Korean name (Saju) Button */}
-          <a
-            id="hero-name-btn"
-            className="btn-3d"
-            href={t.nameUrl}
-            style={{
-              gridColumn: "1 / -1",
-              display: "grid",
-              gridTemplateColumns: "subgrid",
-              alignItems: "center",
-              background: "linear-gradient(135deg, #5b21b6 0%, #7c3aed 100%)",
-              color: "white",
-              padding: "11px 24px",
-              borderRadius: 16,
-              fontSize: 15,
-              fontWeight: 800,
-              textDecoration: "none",
-              boxShadow: "0 8px 24px rgba(109,40,217,0.45), 0 2px 8px rgba(0,0,0,0.3)",
-              transition: "all 0.25s ease",
-            }}
-          >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f8dc93" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ gridColumn: 2 }}>
-              <circle cx="12" cy="12" r="9" />
-              <path d="M12 3a4.5 4.5 0 0 1 0 9a4.5 4.5 0 0 0 0 9" />
-              <circle cx="12" cy="7.5" r="1.1" fill="#f8dc93" />
-              <circle cx="12" cy="16.5" r="1.1" />
-            </svg>
-            <span style={{ gridColumn: 3, textAlign: "left", lineHeight: 1.3 }}>
-              <span style={{ display: "block" }}>{t.nameBtn}</span>
-              <span style={{ display: "block", fontSize: 11.5, fontWeight: 600, color: "#ddd6fe", marginTop: 2 }}>{t.nameSub}</span>
-            </span>
-          </a>
+          {/* 3. Korean name (Saju) + 4. Dream meaning: two smaller buttons side by side */}
+          <div style={{ gridColumn: "1 / -1", display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+            <a
+              id="hero-name-btn"
+              className="btn-3d"
+              href={t.nameUrl}
+              title={t.nameSub}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 8,
+                background: "linear-gradient(135deg, #5b21b6 0%, #7c3aed 100%)",
+                color: "white",
+                padding: "10px 10px",
+                borderRadius: 14,
+                fontSize: 13.5,
+                fontWeight: 800,
+                lineHeight: 1.25,
+                textAlign: "left",
+                textDecoration: "none",
+                boxShadow: "0 8px 24px rgba(109,40,217,0.45), 0 2px 8px rgba(0,0,0,0.3)",
+                transition: "all 0.25s ease",
+              }}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f8dc93" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 3a4.5 4.5 0 0 1 0 9a4.5 4.5 0 0 0 0 9" />
+                <circle cx="12" cy="7.5" r="1.1" fill="#f8dc93" />
+                <circle cx="12" cy="16.5" r="1.1" />
+              </svg>
+              <span>{t.nameBtn}</span>
+            </a>
+
+            <a
+              id="hero-dream-btn"
+              className="btn-3d"
+              href={t.dreamUrl}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 8,
+                background: "linear-gradient(135deg, #1e1b4b 0%, #3730a3 100%)",
+                color: "white",
+                padding: "10px 10px",
+                borderRadius: 14,
+                fontSize: 13.5,
+                fontWeight: 800,
+                lineHeight: 1.25,
+                textAlign: "left",
+                textDecoration: "none",
+                boxShadow: "0 8px 24px rgba(49,46,129,0.5), 0 2px 8px rgba(0,0,0,0.3)",
+                transition: "all 0.25s ease",
+              }}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f8dc93" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+                <circle cx="17" cy="5" r="1" fill="#f8dc93" />
+              </svg>
+              <span>{t.dreamBtn}</span>
+            </a>
+          </div>
           </div>
         </div>
 

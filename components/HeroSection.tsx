@@ -27,7 +27,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "Korean Name\nby Birth Date",
       nameSub: "Named for the element you need",
       nameUrl: "https://www.koricare.kr/link/korean-name/?ref=home",
-      dreamBtn: "Dream\nMeaning",
+      dreamBtn: "What Does My\nDream Mean?",
       dreamUrl: "https://www.koricare.kr/link/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
@@ -46,7 +46,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "ชื่อเกาหลี\nจากวันเกิด",
       nameSub: "ตั้งชื่อตามซาจู เติมธาตุที่คุณต้องการ",
       nameUrl: "https://www.koricare.kr/link/th/korean-name/?ref=home",
-      dreamBtn: "ทำนายฝัน",
+      dreamBtn: "ทำนายฝัน\nแบบเกาหลี",
       dreamUrl: "https://www.koricare.kr/link/th/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
@@ -65,7 +65,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       nameBtn: "Tên Hàn\ntheo ngày sinh",
       nameSub: "Tên bổ sung hành bạn cần",
       nameUrl: "https://www.koricare.kr/link/vi/korean-name/?ref=home",
-      dreamBtn: "Giải mộng",
+      dreamBtn: "Giải mộng\nkiểu Hàn Quốc",
       dreamUrl: "https://www.koricare.kr/link/vi/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
@@ -384,7 +384,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
                 transition: "all 0.25s ease",
               }}
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f8dc93" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+              <svg width="18" height="18" viewBox="2.5 2.5 19.5 19.5" fill="none" stroke="#f8dc93" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                 <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
                 <circle cx="17" cy="5" r="1" fill="#f8dc93" />
               </svg>

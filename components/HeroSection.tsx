@@ -24,10 +24,10 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       linksUrl: "https://www.koricare.kr/link/",
       calcBtn: "Severance Pay Calculator",
       calcUrl: "https://www.koricare.kr/link/severance-calculator",
-      nameBtn: "Korean Name by Birth Date",
+      nameBtn: "Korean Name\nby Birth Date",
       nameSub: "Named for the element you need",
       nameUrl: "https://www.koricare.kr/link/korean-name/?ref=home",
-      dreamBtn: "Dream Meaning",
+      dreamBtn: "Dream\nMeaning",
       dreamUrl: "https://www.koricare.kr/link/korean-dream/?ref=home",
       fbBtn: "Messenger",
       fbUrl: "https://m.me/theokoricare",
@@ -43,7 +43,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       linksUrl: "https://www.koricare.kr/link/th/",
       calcBtn: "โปรแกรมคำนวณเงินชดเชย",
       calcUrl: "https://www.koricare.kr/link/th/severance-calculator",
-      nameBtn: "ชื่อเกาหลีจากวันเกิด",
+      nameBtn: "ชื่อเกาหลี\nจากวันเกิด",
       nameSub: "ตั้งชื่อตามซาจู เติมธาตุที่คุณต้องการ",
       nameUrl: "https://www.koricare.kr/link/th/korean-name/?ref=home",
       dreamBtn: "ทำนายฝัน",
@@ -62,7 +62,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
       linksUrl: "https://www.koricare.kr/link/vi/",
       calcBtn: "Tính tiền trợ cấp thôi việc",
       calcUrl: "https://www.koricare.kr/link/vi/severance-calculator",
-      nameBtn: "Tên Hàn theo ngày sinh",
+      nameBtn: "Tên Hàn\ntheo ngày sinh",
       nameSub: "Tên bổ sung hành bạn cần",
       nameUrl: "https://www.koricare.kr/link/vi/korean-name/?ref=home",
       dreamBtn: "Giải mộng",
@@ -359,7 +359,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
                 <circle cx="12" cy="7.5" r="1.1" fill="#f8dc93" />
                 <circle cx="12" cy="16.5" r="1.1" />
               </svg>
-              <span>{t.nameBtn}</span>
+              <span style={{ whiteSpace: "pre-line" }}>{t.nameBtn}</span>
             </a>
 
             <a
@@ -388,7 +388,7 @@ export default function HeroSection({ lang = "en" }: HeroSectionProps) {
                 <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
                 <circle cx="17" cy="5" r="1" fill="#f8dc93" />
               </svg>
-              <span>{t.dreamBtn}</span>
+              <span style={{ whiteSpace: "pre-line" }}>{t.dreamBtn}</span>
             </a>
           </div>
           </div>
